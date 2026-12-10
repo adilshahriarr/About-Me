@@ -1,30 +1,67 @@
-<p align="center">
-  <img src="./assets/banner.svg" alt="Adil Shahriar — Remote Sensing & GIS · Tea & Plantation AgriTech" width="100%" />
-</p>
+<h1 align="center">Hi, I'm Adil Shahriar 🛰️🌱</h1>
+<h3 align="center">Remote Sensing & GIS Specialist · Precision Agriculture · Tea & Plantation AgriTech</h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/your-profile"><img src="https://img.shields.io/badge/LinkedIn-0d2419?style=for-the-badge&logo=linkedin&logoColor=7ee2a8" /></a>
-  <a href="https://your-blog-link"><img src="https://img.shields.io/badge/Blog-0d2419?style=for-the-badge&logo=substack&logoColor=7ee2a8" /></a>
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-0d2419?style=for-the-badge&logo=gmail&logoColor=7ee2a8" /></a>
+  <img src="https://img.shields.io/badge/Location-Bangladesh-006a4e?style=flat-square" />
+  <img src="https://img.shields.io/badge/Focus-Remote%20Sensing%20%7C%20GIS-1f6feb?style=flat-square" />
+  <img src="https://img.shields.io/badge/Domain-AgriTech-2ea043?style=flat-square" />
 </p>
 
-I build satellite, drone and field-data workflows for precision agriculture in tea gardens and plantations.
+---
 
-### 🍃 Current project
-**[Tea Garden Monitoring System](https://github.com/adilshahriarr/tea-garden-monitoring)**: plot-level monitoring from shapefiles, satellite and UAV imagery combined with field data, and role-based access for admins, managers and users.
+### 👋 About me
 
-### 🧰 Stack
-<p>
-  <img src="https://img.shields.io/badge/Earth_Engine-1a9850?style=flat-square&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white" />
-  <img src="https://img.shields.io/badge/ArcGIS_Pro-2C7AC3?style=flat-square&logo=arcgis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/GDAL_/_Rasterio-5CAE58?style=flat-square" />
-  <img src="https://img.shields.io/badge/PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenDroneMap-3E8E41?style=flat-square" />
-  <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" />
+I turn satellite, drone, and field data into decisions for plantation agriculture.  
+My work sits where **remote sensing**, **GIS**, and **precision farming** meet — mostly in **tea gardens and plantations** in Bangladesh.
+
+- 🛰️ Multispectral satellite & UAV imagery for crop health and plot-level monitoring
+- 🗺️ Spatial data pipelines: shapefiles → analysis → web maps and dashboards
+- 🌿 Tea & plantation AgriTech: yield, vegetation stress, block/section management
+- ✍️ I write about geospatial tech and agriculture on my [blog / newsletter](https://your-blog-link)
+
+---
+
+### 🔭 Currently working on
+
+**🍃 Tea Garden Monitoring System (TGMS)**  
+A dashboard that combines satellite and drone imagery with field data to monitor tea gardens at plot level.
+- Individual plots mapped from shapefiles
+- Vegetation indices and time-series monitoring
+- Role-based access: Root Admin · Admin · Manager · General User
+
+➡️ [View repo](https://github.com/adilshahriarr/tea-garden-monitoring)
+
+---
+
+### 🧰 Tools & Stack
+
+**Remote Sensing:** Google Earth Engine · Sentinel-2 · Landsat · PlanetScope · SNAP  
+**GIS:** QGIS · ArcGIS Pro · PostGIS · GeoServer  
+**Drone / Photogrammetry:** Pix4D · Agisoft Metashape · OpenDroneMap  
+**Programming:** Python (GeoPandas, Rasterio, GDAL, xarray) · JavaScript · SQL  
+**Web Mapping:** Leaflet · OpenLayers · Mapbox  
+**ML for EO:** scikit-learn · Random Forest classification · NDVI/NDRE/time-series analysis
+
+---
+
+### 📌 Areas of interest
+
+`Precision Agriculture` · `Crop Health Monitoring` · `Land Use / Land Cover` · `UAV Remote Sensing` · `Geospatial Web Apps` · `Climate & Agriculture`
+
+---
+
+### 📫 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
+[![Blog](https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=substack&logoColor=white)](https://your-blog-link)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/your-profile)
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=adilshahriarr&show_icons=true&hide_border=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adilshahriarr&layout=compact&hide_border=true" height="150" />
 </p>
 
-### ✍️ Writing
-I write about geospatial technology and agriculture on my [blog / newsletter](https://your-blog-link).
+<p align="center"><i>"Seeing the field from above, managing it from the ground."</i></p>
