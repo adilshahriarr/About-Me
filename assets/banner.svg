@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07140f"/>
+      <stop offset="1" stop-color="#0d2419"/>
+    </linearGradient>
+    <linearGradient id="ndvi" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a50026"/>
+      <stop offset="0.25" stop-color="#f46d43"/>
+      <stop offset="0.5" stop-color="#fee08b"/>
+      <stop offset="0.75" stop-color="#66bd63"/>
+      <stop offset="1" stop-color="#006837"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7ee2a8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7ee2a8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7ee2a8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1f3d2e" stroke-width="1"/>
+    </pattern>
+    <clipPath id="right"><rect x="700" y="0" width="500" height="320"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)" opacity="0.55"/>
+
+  <!-- tea-garden plots (field blocks like shapefile polygons) -->
+  <g clip-path="url(#right)" stroke="#7ee2a8" stroke-width="1.2" stroke-opacity="0.7">
+    <polygon points="740,40 880,28 900,120 760,138" fill="#006837" fill-opacity="0.55"/>
+    <polygon points="880,28 1030,20 1050,110 900,120" fill="#66bd63" fill-opacity="0.45"/>
+    <polygon points="1030,20 1180,30 1170,118 1050,110" fill="#1a9850" fill-opacity="0.5"/>
+    <polygon points="760,138 900,120 915,215 775,232" fill="#a6d96a" fill-opacity="0.4"/>
+    <polygon points="900,120 1050,110 1062,205 915,215" fill="#fee08b" fill-opacity="0.35"/>
+    <polygon points="1050,110 1170,118 1165,210 1062,205" fill="#006837" fill-opacity="0.5"/>
+    <polygon points="775,232 915,215 925,300 790,312" fill="#66bd63" fill-opacity="0.45"/>
+    <polygon points="915,215 1062,205 1070,292 925,300" fill="#f46d43" fill-opacity="0.35"/>
+    <polygon points="1062,205 1165,210 1160,296 1070,292" fill="#1a9850" fill-opacity="0.5"/>
+  </g>
+  <!-- tea row texture -->
+  <g clip-path="url(#right)" stroke="#d9f99d" stroke-opacity="0.12" stroke-width="1">
+    <path d="M700 60 Q950 20 1200 70 M700 100 Q950 60 1200 110 M700 140 Q950 100 1200 150 M700 180 Q950 140 1200 190 M700 220 Q950 180 1200 230 M700 260 Q950 220 1200 270 M700 300 Q950 260 1200 310" fill="none"/>
+  </g>
+
+  <!-- satellite scan sweep -->
+  <rect x="700" y="0" width="90" height="320" fill="url(#scan)" clip-path="url(#right)">
+    <animate attributeName="x" values="680;1200" dur="5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- satellite icon -->
+  <g transform="translate(1110,48) rotate(-25)" opacity="0.9">
+    <rect x="-9" y="-7" width="18" height="14" rx="2" fill="#e6f4ea"/>
+    <rect x="-38" y="-5" width="26" height="10" fill="#7ee2a8"/>
+    <rect x="12" y="-5" width="26" height="10" fill="#7ee2a8"/>
+    <path d="M0 7 L0 15" stroke="#e6f4ea" stroke-width="2"/>
+  </g>
+
+  <!-- text -->
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="60" y="78" fill="#7ee2a8" font-size="15" letter-spacing="4" font-weight="600">REMOTE SENSING · GIS · AGRITECH</text>
+    <text x="60" y="140" fill="#f1f8f3" font-size="52" font-weight="700">Adil Shahriar</text>
+    <text x="60" y="184" fill="#b7d3c2" font-size="21">Satellite, drone &amp; field data for tea and plantation agriculture</text>
+    <text x="60" y="262" fill="#7c9a89" font-size="14" letter-spacing="1">NDVI</text>
+    <rect x="104" y="250" width="240" height="14" rx="7" fill="url(#ndvi)"/>
+    <text x="360" y="262" fill="#7c9a89" font-size="14" letter-spacing="1">BANGLADESH</text>
+  </g>
+</svg>
