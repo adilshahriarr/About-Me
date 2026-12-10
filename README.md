@@ -64,4 +64,14 @@ A dashboard that combines satellite and drone imagery with field data to monitor
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adilshahriarr&layout=compact&hide_border=true" height="150" />
 </p>
 
+### 📈 GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=adilshahriarr&hide_border=true&theme=default" height="150" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adilshahriarr&theme=github-compact&hide_border=true&area=true" width="100%" />
+</p>
+
 <p align="center"><i>"Seeing the field from above, managing it from the ground."</i></p>
