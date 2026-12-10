@@ -74,4 +74,28 @@ A dashboard that combines satellite and drone imagery with field data to monitor
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=adilshahriarr&theme=github-compact&hide_border=true&area=true" width="100%" />
 </p>
 
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adilshahriarr&theme=github_dark" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=adilshahriarr&theme=github_dark" height="160" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=adilshahriarr&theme=github_dark" height="160" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=adilshahriarr&theme=github_dark" height="160" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=adilshahriarr&theme=github_dark&utcOffset=6" height="160" />
+</p>
+
+### 🏆 Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=adilshahriarr&theme=flat&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=adilshahriarr&style=flat-square&color=2ea043&label=Profile+views" />
+</p>
+
 <p align="center"><i>"Seeing the field from above, managing it from the ground."</i></p>
