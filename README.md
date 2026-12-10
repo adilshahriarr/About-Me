@@ -21,18 +21,6 @@ My work sits where **remote sensing**, **GIS**, and **precision farming** meet �
 
 ---
 
-### 🔭 Currently working on
-
-**🍃 Tea Garden Monitoring System (TGMS)**  
-A dashboard that combines satellite and drone imagery with field data to monitor tea gardens at plot level.
-- Individual plots mapped from shapefiles
-- Vegetation indices and time-series monitoring
-- Role-based access: Root Admin · Admin · Manager · General User
-
-➡️ [View repo](https://github.com/adilshahriarr/tea-garden-monitoring)
-
----
-
 ### 🧰 Tools & Stack
 
 **Remote Sensing:** Google Earth Engine · Sentinel-2 · Landsat · PlanetScope · SNAP  
